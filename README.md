@@ -122,7 +122,30 @@ public class ClientService {
 
 RestTemplate est en mode **maintenance** depuis Spring 5. Pour les nouveaux projets, il est recommandé d'utiliser **WebClient** (voir TP-21).
 
-## 👨‍💻 Auteur
+## � Captures d'écran
+
+### Eureka Dashboard
+![Eureka](image.png)
+
+### Services enregistrés
+![Services](image-1.png)
+
+### Test RestTemplate
+![RestTemplate Test](image-2.png)
+
+### Réponse API
+![API Response](image-3.png)
+
+### Communication inter-services
+![Inter-service](image-4.png)
+
+### Gateway Routing
+![Gateway](image-5.png)
+
+### Architecture complète
+![Architecture](image-6.png)
+
+## �👨‍💻 Auteur
 
 **Ilyas MICHICH**
 
